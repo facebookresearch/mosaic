@@ -164,6 +164,7 @@ class MemorySnapshot(SnapshotLoader):
         for item in stack_trace_dict:
             stack_trace_str += f"{item['filename']}: {item['line']}" + "<br>"
         return stack_trace_str
+        # pyrefly: ignore [unreachable]
         pass
 
     # pyrefly: ignore [bad-return]
@@ -172,6 +173,7 @@ class MemorySnapshot(SnapshotLoader):
         for item in stack_trace_dict:
             stack_trace_str += f"{item.filename}: {item.line}" + "<br>"
         return stack_trace_str
+        # pyrefly: ignore [unreachable]
         pass
 
     def _stat_memory_usage_with_range(
