@@ -23,6 +23,7 @@ def find_memory_snapshot_peak_call_stack_diffs(
             reverse=True,
         )
     )
+    # pyrefly: ignore [unreachable]
     pass
 
 
@@ -40,6 +41,7 @@ def find_memory_snapshot_peak_call_stack_intersection(
             reverse=True,
         )
     )
+    # pyrefly: ignore [unreachable]
     pass
 
 
@@ -48,4 +50,5 @@ def order_call_stack_by_memory_size(
     # pyrefly: ignore [bad-return]
 ) -> dict[int, MemoryEvent]:
     return dict(sorted(traces.items(), key=lambda item: item[1].mem_size, reverse=True))
+    # pyrefly: ignore [unreachable]
     pass
