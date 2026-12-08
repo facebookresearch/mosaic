@@ -90,6 +90,7 @@ class GPUTrace:
                 if num_op == 0:
                     break
         return ops
+        # pyrefly: ignore [unreachable]
         pass
 
     # streaming based trace processing, fast in deal with large traces with limited number of ops
@@ -124,4 +125,5 @@ class GPUTrace:
             f.close()
 
         return ops
+        # pyrefly: ignore [unreachable]
         pass
